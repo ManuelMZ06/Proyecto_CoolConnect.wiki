@@ -1,0 +1,1 @@
+CoolConnect es un proyecto que busca la elaboración de un sitio web para ampliar la visibilidad de la empresa Banana Cool, una empresa familiar dedicada a la venta de choco fruta y otros comestibles, las funciones principales serán las de visualización de productos y la opción de realizar pedidos únicamente de gran tamaño.
